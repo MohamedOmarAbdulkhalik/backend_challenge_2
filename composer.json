@@ -1,0 +1,16 @@
+{
+    "name": "moham/hw",
+    "autoload": {
+        "psr-4": {
+            "Moham\\Hw\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mohammed Omar Abdulkhaleq Esmail",
+            "email": "mohamedalaghbari20@gmail.com"
+        }
+    ],
+    "require": {}
+    
+}
